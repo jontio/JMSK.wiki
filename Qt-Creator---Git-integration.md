@@ -1,4 +1,4 @@
-# Qt Creator / Git integration
+# Windows Qt Creator / Git integration
 
 I had some trouble getting Qt talk to GitHub on Windows. As others seem to have also this is a quick note to help others and me to remember how to set up Qt Creator and Git to talk to GitHub.
 
