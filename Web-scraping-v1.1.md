@@ -11,6 +11,8 @@ The built in IDs are...
 
 Other IDs are user defined in tools -> setting -> web scraper.
 
+![](http://jontio.github.io/JMSK/settings-web-scraper.png)
+
 The following video shows how to set up this dynamic content.
 
 [![Dynamic inclusions](http://img.youtube.com/vi/8qf3G8GeEyI/0.jpg)](http://www.youtube.com/watch?v=8qf3G8GeEyI)
