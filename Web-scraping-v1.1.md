@@ -19,4 +19,7 @@ The following video shows how to set up this dynamic content.
 
 https://www.youtube.com/embed/8qf3G8GeEyI
 
+
+[Back to Manual content](Manual latest)
+
 [regexpr]: https://en.wikipedia.org/wiki/Regular_expression
