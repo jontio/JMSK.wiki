@@ -31,3 +31,15 @@ The enable beacon setting will cause a periodic beacon to happen using the setti
 ##TX/RX
 
 TX/RX starts and stops the modulator manually. The demodulator runs even when the modulation is running.
+
+##Yellow vertical line and green bar
+
+The yellow vertical line signifies the current RX frequency. The green bar around the vertical line is the locking bandwidth. To change the RX frequency either click with the mouse to the desired frequency or click and drag the green locking bandwidth to the desired frequency.
+
+##Freq and EbNo in status bar
+
+"Freq" in the status bar shows the current reception frequency; this frequency will always be within the locking bandwidth.
+
+"EbNo" is the signal strength. It is reported in energy per received bit with respect to the noise density. Theoretically even values less than 10dB are usable.
+
+![](http://jontio.github.io/JMSK/EbNo.png)
