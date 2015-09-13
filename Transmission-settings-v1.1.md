@@ -32,3 +32,7 @@ The postamble ("post") is transmitted after the main content has been transmitte
 ##Beaconing
 
 If beaconing is enabled then "idle time" is the time between transmissions. JMSK will randomly select a time between the two given idle time values and will attempt to transmit at this time. If a signal is already detected, beaconing will back off and choose another random time to transmit.
+
+
+
+[Manual](Manual V1.1.0)
