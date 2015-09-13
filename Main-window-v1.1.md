@@ -1,5 +1,8 @@
 #Main window
 
+
+[Back to Manual content](Manual latest)
+
 ![](http://jontio.github.io/JMSK/jmsk-screenshot-win-v1.1.png)
 
 Main window
