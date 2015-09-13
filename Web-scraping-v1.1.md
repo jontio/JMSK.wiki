@@ -12,7 +12,7 @@ The built in IDs are...
 * [date]
 * [date_utc]
 
-Other IDs are user defined in tools -> setting -> web scraper.
+Other IDs are user defined in `tools -> setting -> web scraper`.
 
 ![](http://jontio.github.io/JMSK/settings-web-scraper.png)
 
