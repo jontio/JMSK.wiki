@@ -29,7 +29,7 @@ The transmit on idle setting causes the modulator to not stop transmitting once 
 
 ##Enable Beacon
 
-The enable beacon setting will cause a periodic beacon to happen using the settings as given in tools -> settings -> transmission
+The enable beacon setting will cause a periodic beacon to happen using the settings as given in `tools -> settings -> transmission`
 
 ##TX/RX
 
