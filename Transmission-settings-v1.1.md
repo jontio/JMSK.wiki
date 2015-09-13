@@ -1,5 +1,8 @@
 #Transmission settings
 
+
+[Back to Manual content](Manual latest)
+
 Transmission settings can be found by going to tools -> Settings -> transmission
 
 ![](http://jontio.github.io/JMSK/settings-transmission.png)
@@ -35,4 +38,5 @@ If beaconing is enabled then "idle time" is the time between transmissions. JMSK
 
 
 
-[Manual](Manual latest)
+
+[Back to Manual content](Manual latest)
