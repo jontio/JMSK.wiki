@@ -1,3 +1,5 @@
+#Manual - latest / Web scraping
+
 Web scraping allows dynamic content to be included in transmissions. For example an ID like [time] is translated into the current time, [wind] into the current wind conditions and so on. These translations are performed by using [regular expressions][regexpr] on webpages and replacing the IDs with the captured text from the regular expression.
 
 The built in IDs are...
