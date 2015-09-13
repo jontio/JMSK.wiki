@@ -35,4 +35,4 @@ If beaconing is enabled then "idle time" is the time between transmissions. JMSK
 
 
 
-[Manual](Manual V1.1.0)
+[Manual](Manual latest)
