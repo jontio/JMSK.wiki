@@ -43,3 +43,6 @@ The yellow vertical line signifies the current RX frequency. The green bar aroun
 "EbNo" is the signal strength. It is reported in energy per received bit with respect to the noise density. Theoretically even values less than 10dB are usable.
 
 ![](http://jontio.github.io/JMSK/EbNo.png)
+
+
+[Manual](Manual V1.1.0)
