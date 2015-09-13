@@ -3,7 +3,7 @@
 
 [Back to Manual content](Manual latest)
 
-Transmission settings can be found by going to tools -> Settings -> transmission
+Transmission settings can be found by going to `tools -> Settings -> transmission`
 
 ![](http://jontio.github.io/JMSK/settings-transmission.png)
 
