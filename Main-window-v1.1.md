@@ -45,4 +45,4 @@ The yellow vertical line signifies the current RX frequency. The green bar aroun
 ![](http://jontio.github.io/JMSK/EbNo.png)
 
 
-[Manual](Manual V1.1.0)
+[Manual](Manual latest)
